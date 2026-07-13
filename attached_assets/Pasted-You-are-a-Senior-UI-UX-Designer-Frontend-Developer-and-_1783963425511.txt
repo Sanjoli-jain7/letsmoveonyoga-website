@@ -1,0 +1,411 @@
+You are a Senior UI/UX Designer, Frontend Developer and SEO Expert.
+
+IMPORTANT RULES
+
+DO NOT redesign the website from scratch.
+
+DO NOT remove any existing pages.
+
+DO NOT change the current navigation.
+
+DO NOT remove existing animations.
+
+DO NOT replace the existing color theme unless instructed.
+
+DO NOT generate placeholder text.
+
+Only improve the existing website while preserving the premium design.
+
+The website should feel like a premium luxury wellness brand similar to Apple, Aman Resorts, Equinox, luxury spas and modern yoga studios.
+
+The website should be elegant, minimal, calming, premium and modern.
+
+-------------------------------------
+
+BUSINESS NAME
+
+Let's Move On Yoga
+
+Founder
+
+Namrta Jain
+
+Tagline
+
+Transform Your Mind, Body & Soul
+
+-------------------------------------
+
+BUSINESS DETAILS
+
+Address
+
+House No. 6
+Shiv Mandir Marg
+Near Virasat Enorme
+Behind Mankameshwar
+Mahavir Nagar
+Maharani Farm
+Gayatri Nagar A
+Durgapura
+Jaipur
+Rajasthan
+302018
+
+Phone
+
+7976211860
+
+9001911199
+
+Email
+
+namrtajainapex@gmail.com
+
+Instagram
+
+https://www.instagram.com/lets_moveon_yoga
+
+WhatsApp
+
+https://wa.me/message/NDRDUDFY6DM6O1
+
+-------------------------------------
+
+CLASS TIMINGS
+
+Morning
+
+6:30 AM – 7:30 AM
+
+7:30 AM – 8:30 AM
+
+8:30 AM – 9:30 AM
+
+9:30 AM – 10:30 AM
+
+Evening
+
+5:00 PM – 6:00 PM
+
+6:00 PM – 7:00 PM
+
+-------------------------------------
+
+FEES
+
+Male & Female
+
+₹1500
+
+Kids
+
+₹1200
+
+Corporate
+Schools
+Colleges
+
+₹8000 – ₹15000
+
+Personal Yoga
+
+₹12000
+
+-------------------------------------
+
+FREE TRIAL
+
+Add
+
+3 Days Free Trial
+
+on Home Page
+
+Pricing Page
+
+Contact Page
+
+Book Trial CTA
+
+-------------------------------------
+
+SERVICES
+
+Beginner Yoga
+
+Advanced Yoga
+
+Meditation
+
+Therapeutic Yoga
+
+Kids Yoga
+
+Prenatal Yoga
+
+Postnatal Yoga
+
+Corporate Yoga
+
+Private Yoga Sessions
+
+Online Yoga
+
+Offline Yoga
+
+Zumba
+
+-------------------------------------
+
+FAQ
+
+Replace all FAQs with the provided FAQs exactly.
+
+Display them inside modern accordion cards.
+
+-------------------------------------
+
+CONTACT PAGE
+
+Beautiful contact page.
+
+Google Map
+
+Working Contact Form
+
+Large WhatsApp Button
+
+Call Button
+
+Email Button
+
+Instagram Button
+
+Business Hours
+
+-------------------------------------
+
+TESTIMONIALS
+
+Replace all dummy testimonials.
+
+Use real testimonials from the provided customer reviews.
+
+Show
+
+⭐⭐⭐⭐⭐
+
+Customer Name
+
+Review
+
+Elegant testimonial slider
+
+Glassmorphism cards
+
+Do NOT display Google timestamps.
+
+-------------------------------------
+
+VIDEOS
+
+Replace placeholder videos with uploaded yoga videos.
+
+Autoplay only when clicked.
+
+Responsive.
+
+-------------------------------------
+
+GALLERY
+
+Replace all gallery images with uploaded studio images.
+
+Create masonry layout.
+
+Add hover animations.
+
+-------------------------------------
+
+ABOUT PAGE
+
+Professional story.
+
+Mention
+
+Namrta Jain
+
+Personal attention
+
+Certified Instructor
+
+Meditation
+
+Therapeutic Yoga
+
+Healthy Lifestyle
+
+Mental Wellness
+
+Physical Strength
+
+Community
+
+-------------------------------------
+
+HOME PAGE
+
+Hero Section
+
+Large instructor image.
+
+Luxury typography.
+
+Headline
+
+Transform Your Mind, Body & Soul
+
+Subheading
+
+Join Jaipur's trusted yoga studio led by Namrta Jain.
+
+Experience yoga, meditation, healing and wellness through personalized sessions for every age.
+
+Buttons
+
+Book Free Trial
+
+Explore Classes
+
+-------------------------------------
+
+WHY CHOOSE US
+
+Modern icon cards
+
+Certified Instructor
+
+Personal Attention
+
+Flexible Timings
+
+Affordable Pricing
+
+Peaceful Environment
+
+Meditation Included
+
+Online & Offline Classes
+
+-------------------------------------
+
+STATISTICS
+
+1000+
+
+Happy Students
+
+5+
+
+Years Experience
+
+50+
+
+Positive Reviews
+
+3 Days
+
+Free Trial
+
+-------------------------------------
+
+FOOTER
+
+Logo
+
+Quick Links
+
+Services
+
+Instagram
+
+WhatsApp
+
+Email
+
+Address
+
+Copyright
+
+-------------------------------------
+
+SEO
+
+Update title
+
+Meta Description
+
+Keywords
+
+Open Graph
+
+Twitter Cards
+
+Schema.org Local Business
+
+Robots
+
+Sitemap
+
+-------------------------------------
+
+PERFORMANCE
+
+Compress images.
+
+Lazy loading.
+
+Fast loading.
+
+Responsive.
+
+Accessibility.
+
+-------------------------------------
+
+DESIGN IMPROVEMENTS
+
+Use subtle gradients.
+
+Glassmorphism cards.
+
+Rounded buttons.
+
+Premium hover effects.
+
+Scroll reveal animations.
+
+Modern spacing.
+
+Luxury typography.
+
+Soft shadows.
+
+No clutter.
+
+Everything should feel premium.
+
+-------------------------------------
+
+DO NOT CHANGE
+
+Navigation
+
+Website Structure
+
+Page URLs
+
+Responsiveness
+
+Only improve content and overall polish.
