@@ -1,0 +1,185 @@
+You are editing an existing premium yoga website.
+
+IMPORTANT:
+- Do NOT redesign the website.
+- Do NOT change the layout, colors, animations, typography, responsiveness, navigation or footer.
+- Do NOT remove any pages.
+- Only replace placeholder content with the following information while keeping the existing premium UI exactly the same.
+
+BUSINESS INFORMATION
+
+Business Name:
+Let's Move On Yoga
+
+Founder / Instructor:
+Namrta Jain
+
+Address:
+House No. 6,
+Shiv Mandir Marg,
+Near Virasat Enorme,
+Behind Mankameshwar,
+Mahavir Nagar,
+Maharani Farm,
+Gayatri Nagar A,
+Durgapura,
+Jaipur,
+Rajasthan 302018
+
+Phone Numbers:
+7976211860
+9001911199
+
+Email:
+namrtajainapex@gmail.com
+
+Instagram:
+https://www.instagram.com/lets_moveon_yoga
+
+WhatsApp:
+https://wa.me/message/NDRDUDFY6DM6O1
+
+----------------------------------
+
+CLASS TIMINGS
+
+Morning Batch
+
+6:30 AM – 7:30 AM
+
+7:30 AM – 8:30 AM
+
+8:30 AM – 9:30 AM
+
+9:30 AM – 10:30 AM
+
+Evening Batch
+
+5:00 PM – 6:00 PM
+
+6:00 PM – 7:00 PM
+
+----------------------------------
+
+FEES
+
+Male & Female
+₹1500
+
+Kids
+₹1200
+
+Corporate / Schools / Colleges
+₹8000–₹15000
+
+Personal Yoga
+₹12000
+
+----------------------------------
+
+FREE TRIAL
+
+Offer 3 Days Free Trial Classes.
+
+Add attractive CTA buttons throughout the website.
+
+----------------------------------
+
+FAQ
+
+Replace all FAQs with the provided FAQs exactly.
+
+Do not shorten them.
+
+Display them inside elegant accordion cards.
+
+----------------------------------
+
+TESTIMONIALS
+
+Replace all existing testimonials with authentic client testimonials based on the reviews provided.
+
+Show:
+⭐ 5 Star Rating
+Customer Name
+Review
+
+Use a premium testimonial slider.
+
+Do not copy Google timestamps.
+
+Do not mention "Google Review".
+
+Display only customer name and review.
+
+Select the best 8–10 reviews.
+
+----------------------------------
+
+CONTACT PAGE
+
+Update Contact Page.
+
+Include
+
+Google Map placeholder
+
+Phone buttons
+
+WhatsApp Button
+
+Instagram Button
+
+Email Button
+
+Working Contact Form
+
+Working WhatsApp Chat button floating on every page.
+
+----------------------------------
+
+FOOTER
+
+Update footer with
+
+Business Name
+
+Address
+
+Phone
+
+Email
+
+Instagram
+
+Quick Links
+
+Copyright
+
+----------------------------------
+
+SEO
+
+Update title
+
+meta description
+
+keywords
+
+OpenGraph tags
+
+Structured data
+
+Local Business Schema
+
+----------------------------------
+
+Keep every page mobile responsive.
+
+Keep premium animations.
+
+Keep modern glassmorphism.
+
+Keep all existing styling.
+
+Only replace content.
