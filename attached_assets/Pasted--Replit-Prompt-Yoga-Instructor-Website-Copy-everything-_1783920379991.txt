@@ -1,0 +1,55 @@
+# Replit Prompt — Yoga Instructor Website
+
+Copy everything in the box below and paste it into Replit's AI Agent as your first message.
+
+---
+
+```
+Build me a professional, multi-page yoga instructor website using ONLY plain HTML, CSS, and vanilla JavaScript — no React, no Vue, no build tools, no framework. I need to be able to open each .html file directly in a code editor and hand-edit text/images later without any build step, so keep the structure simple and readable.
+
+STRUCTURE: Create these 13 pages as separate .html files, all sharing one style.css and one script.js:
+1. index.html — Home
+2. about.html — About the instructor (bio, philosophy, certifications)
+3. classes.html — Classes/programs offered (types of yoga, levels)
+4. schedule.html — Weekly schedule and pricing/packages
+5. gallery.html — Photo gallery
+6. videos.html — Video gallery (embedded YouTube/Vimeo placeholders)
+7. testimonials.html — Student testimonials/reviews
+8. blog.html — Blog/articles listing page
+9. blog-post.html — Single blog post template
+10. workshops.html — Workshops & retreats
+11. location.html — Location, map embed, directions
+12. contact.html — Contact form (name, email, phone, message — front-end only, no backend yet) + WhatsApp/phone/email/social links
+13. faq.html — Frequently asked questions (accordion style using vanilla JS)
+
+DESIGN DIRECTION:
+- Calm, premium, minimal aesthetic — think earthy tones (sage green, warm beige/cream, soft terracotta), generous white space, elegant serif headings paired with a clean sans-serif body font
+- Large, high-quality hero image/video section on the homepage with a short tagline
+- Sticky/clean navigation bar, consistent across all 13 pages, with a mobile hamburger menu
+- Smooth scroll animations and subtle hover effects (nothing flashy/distracting — this should feel calming, not like a tech startup)
+- Fully responsive: must look great on mobile, tablet, and desktop
+- Consistent footer on all pages with quick links, social icons, contact info, and copyright
+- Testimonial cards, class cards, and pricing cards should have a soft-shadow, rounded-corner card style
+- Use placeholder images from a free source (like placeholder.com or unsplash placeholder URLs) wherever I haven't given you real photos yet, clearly marked so I can swap them later
+- Add appropriate meta tags (title, description) on every page for SEO, and a sitemap.xml + robots.txt
+
+TECHNICAL REQUIREMENTS:
+- Clean, commented code so a non-developer can find and edit text/images easily (add HTML comments like <!-- EDIT: Studio name here --> near key editable spots)
+- Optimize images (use width/height attributes, lazy loading)
+- Include a simple contact form using a free form backend like Formspree or Web3Forms (explain how I connect my email to it)
+- Add Google Fonts (pick 1 heading font + 1 body font that fits the calm/premium aesthetic)
+- Add basic accessibility: alt text on all images, proper heading hierarchy, aria-labels on nav/buttons
+
+CONTENT — use this information exactly, and where I haven't given you something, insert an obvious placeholder like [ADD PRICING HERE]:
+
+[PASTE YOUR YOGA CENTRE INFO HERE — see the checklist I'm sending separately]
+
+After building, give me a short summary of the file structure and how to preview it, and tell me clearly which parts still need my real content/photos.
+```
+
+---
+
+### Tips for using this in Replit
+- Paste the whole content info block (from the checklist) into the `[PASTE YOUR YOGA CENTRE INFO HERE]` spot before sending
+- If Replit's agent asks follow-up questions, answer them — don't let it guess
+- Once it generates the site, ask it to "zip the project" or just download the whole folder so I (or you) can move it to Vercel later
