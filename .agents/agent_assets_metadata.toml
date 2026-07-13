@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "sBAtZumta1ds1VHV94YGH"
+uri = "file://exports/lets-moveon-yoga-site.zip"
+type = "unspecified"
+title = "Let's MoveOn Yoga — Site Source (HTML/CSS/JS)"
